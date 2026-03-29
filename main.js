@@ -1,0 +1,15 @@
+const alunos = [
+  { nome: "João", nota: 7 },
+  { nome: "Maria", nota: 5 },
+  { nome: "Pedro", nota: 8 },
+  { nome: "Ana", nota: 6 },
+  { nome: "Lucas", nota: 4 }
+];
+
+const alunosAprovados = (lista) => {
+  return lista.filter(aluno => aluno.nota >= 6);
+};
+
+const aprovados = alunosAprovados(alunos);
+
+console.log(aprovados);
